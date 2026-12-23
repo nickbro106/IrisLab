@@ -25,8 +25,8 @@ Built by **Neel Sanjaybhai Chavda**, a 14-year-old Standard 9 student from Gujar
 
 ## Screenshots
 
-- Landing View: `assets/irislab-home.png` (replace or embed with `![IrisLab Home](assets/irislab-home.png)` once uploaded)
-- Photo Analysis: `assets/irislab-photo-analysis.png` (replace or embed with `![IrisLab Photo Analysis](assets/irislab-photo-analysis.png)` once uploaded)
+![IrisLab Home](assets/irislab-home.png)
+![IrisLab Photo Analysis](assets/irislab-photo-analysis.png)
 
 ## Releases
 
